@@ -1,0 +1,2 @@
+# LuxyWears
+Django project
